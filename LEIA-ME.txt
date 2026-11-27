@@ -1,0 +1,18 @@
+MOTEL VIP — SITE COM PEDIDO DE AGENDAMENTO
+
+ARQUIVOS
+- index.html: página e campos do pedido
+- style.css: estilos responsivos
+- script.js: menu, validação de data, agendamento via WhatsApp, galeria e FAQ
+- assets/: imagem referencial
+- motel-vip-site-completo.html: versão independente com CSS, JavaScript e imagem embutidos
+
+COMO ABRIR
+Na versão ZIP, extraia todos os arquivos e abra index.html mantendo a pasta assets, style.css e script.js junto. Alternativamente, abra motel-vip-site-completo.html.
+
+AGENDAMENTO
+O CTA “Solicitar agendamento” leva ao formulário. A pessoa informa nome, data, horário e período desejado. O site bloqueia datas passadas, prepara o texto e abre o WhatsApp para a pessoa revisar e enviar. O motel precisa responder para confirmar disponibilidade e reserva; o formulário não consulta vagas automaticamente nem garante uma reserva.
+
+O telefone está configurado como 55 46 99938-6653, conforme uma listagem pública independente. Confirme o número com o estabelecimento antes de publicar. Para trocar, atualize MOTEL_WHATSAPP no script.js e os links tel: e wa.me no index.html.
+
+A foto da galeria foi encontrada em diretório independente, e os dois detalhes são recortes da mesma imagem. Confirme autorização para uso comercial ou troque por fotos próprias autorizadas.
